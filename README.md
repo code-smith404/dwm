@@ -36,12 +36,12 @@ Personal **dwm** and **Polybar** configuration files, including a coordinated du
 
 > **Important:** This repository contains configuration snapshots, not the complete dwm source code. The dwm config expects `dwm.c` to already include the required `anybar` support.
 
-## Quick install
+## Install
 
 Clone the repository:
 
 ```bash
-git clone git@github.com:code-smith404/dwm.git ~/dwm-configs
+git clone git@github.com:code-smith404/dwm.git 
 ```
 
 The following commands create timestamped backups before replacing existing files.
