@@ -1,0 +1,9 @@
+/* Shared dusk palette for the optional Polybar Rofi themes. */
+
+* {
+  al:    #00000000;
+  bg:    #0d0a0fff;
+  ac:    #8a5cf0ff;
+  se:    #2c2335ff;
+  fg:    #e6dee5ff;
+}
